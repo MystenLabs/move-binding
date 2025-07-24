@@ -1,0 +1,19 @@
+[package]
+name = "move-binding-cli"
+version = "0.1.0"
+authors = ["Mysten Labs <build@mystenlabs.com>"]
+license = "Apache-2.0"
+publish = false
+edition = "2021"
+
+[dependencies]
+move-binding = { path = "../move-binding" }
+clap = { version = "4.5.11", features = ["derive"] }
+syn = { version = "2.0.98", features = ["full"] }
+tokio = { version = "1.43.0", features = ["full"] }
+anyhow = "1.0.98"
+prettyplease = "0.2.32"
+
+[[bin]]
+name = "move-binding-cli"
+path = "src/main.rs"
